@@ -100,6 +100,11 @@ footer{
   text-align:center;
   line-height:1.8;
 }
+footer a{
+  color:#e2e9f0;
+  text-underline-offset:3px;
+}
+footer a:hover{color:#fff}
 .not-found .lead{margin-top:20px}
 .not-found .actions{margin-top:28px}
 
